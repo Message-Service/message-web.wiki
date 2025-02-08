@@ -1,11 +1,15 @@
 ### FE
-- API 호출 라이브러리
-- 프레임워크
-- CSS 라이브러리 (바닐라, 스타일드 컴포넌트?, 테일윈드, etc..)
-- 전역상태 관리 라이브러리
-- 패키지 관리자 npm: default (가장 간단) yarn: trend  (라이브러리 -> 가상화 / 압축 // 러닝커브 높음) pnpm: 괴짜  (사용안해봄)
-
+- Language: TypeScript
+-  Framework: React
+- API Library: axios
+- Global State Library:  React Context + useReducer(표준)
+- Package Manger: npm + yarn(나중에 가능하면 이걸로 개선)
 
 ### BE
-
-??
+- lang: JAVA (17)
+- frame works : Srpgin boot (3.2.x)
+- server OS : ubuntu
+- message Queue: kafka
+- DB : Mysql
+- package: gradle
+- Websocket: ??
