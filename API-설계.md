@@ -1,6 +1,8 @@
 ### 1. 회원가입 (User Signup)
 
-**URI:** `/users/signup` **Method:** `POST`
+**URI:** `/users/signup`
+
+**Method:** `POST`
 
 #### **Request Body**
 
@@ -22,7 +24,9 @@
 
 ### 2. 로그인 (User Signin)
 
-**URI:** `/users/signin` **Method:** `POST`
+**URI:** `/users/signin`
+
+**Method:** `POST`
 
 #### **Request Body**
 
@@ -51,7 +55,9 @@
 
 ### 3. 로그아웃 (User Signout)
 
-**URI:** `/users/signout` **Method:** `POST`
+**URI:** `/users/signout`
+
+**Method:** `POST`
 
 #### **Request Body**
 
@@ -70,7 +76,9 @@
 
 ### 4. 탈퇴 (User Deletion)
 
-**URI:** `/users` **Method:** `DELETE`
+**URI:** `/users` 
+
+**Method:** `DELETE`
 
 #### **Request Body**
 
@@ -89,7 +97,9 @@
 
 ### 5. 채팅방 생성 (Create Chat Room)
 
-**URI:** `/users/{userId}/room` **Method:** `POST`
+**URI:** `/users/{userId}/room` 
+
+**Method:** `POST`
 
 #### **Path Parameter**
 
@@ -157,7 +167,9 @@
 
 ### 7. 채팅방 입장 (Join Chat Room)
 
-**URI:** `/rooms/{roomId}/member` **Method:** `POST`
+**URI:** `/rooms/{roomId}/member` 
+
+**Method:** `POST`
 
 #### **Path Parameter**
 
@@ -186,7 +198,9 @@
 
 ### 8. 채팅방 내 멤버 조회 (Get Chat Room Members)
 
-**URI:** `/rooms/{roomId}/members` **Method:** `GET`
+**URI:** `/rooms/{roomId}/members` 
+
+**Method:** `GET`
 
 #### **Path Parameter**
 
@@ -217,7 +231,9 @@
 
 ### 9. 채팅방 메시지 조회 (Get Chat Messages)
 
-**URI:** `/rooms/{roomId}/messages` **Method:** `GET`
+**URI:** `/rooms/{roomId}/messages` 
+
+**Method:** `GET`
 
 #### **Query Parameters**
 
